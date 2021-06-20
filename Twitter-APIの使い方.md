@@ -16,6 +16,12 @@ APIリファレンス: https://developer.twitter.com/en/docs/twitter-api/tweets/
 指定されたキーワードで最新のツイート25件のURL, テキストを標準出力に表示します。
 広告(大谷選手だったらザバスのキャンペーン)やRTしてるだけのようなツイートまで取得されてしまうのが悩み
 
+実行例
+```
+$ python get_latest_tweet.py --q 大谷翔平
+```
+
+get_latest_tweet.py
 ```python
 import requests
 import json
