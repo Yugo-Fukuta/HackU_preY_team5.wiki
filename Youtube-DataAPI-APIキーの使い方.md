@@ -20,7 +20,7 @@ $ python sample_search.py --q 大谷翔平
 ソースコード
 sample-search.py
 ```python
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timedelta
 from apiclient.discovery import build
 from apiclient.errors import HttpError
 from oauth2client.tools import argparser
