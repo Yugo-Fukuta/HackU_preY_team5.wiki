@@ -6,7 +6,8 @@ $ pip install requests
 ## 使用するAPI
 Recent searchという最新のツイートをリストで取得するAPIを使います。
 かなりクエリパラメーターが多様なので、どれを指定するか検討が必要かと思います。
-https://developer.twitter.com/en/docs/twitter-api/tweets/search/api-reference/get-tweets-search-recent
+
+APIリファレンス: https://developer.twitter.com/en/docs/twitter-api/tweets/search/api-reference/get-tweets-search-recent
 
 １つのトークンで15分あたり180リクエストが限界だそうです。
 
