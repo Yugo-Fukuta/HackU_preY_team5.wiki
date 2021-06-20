@@ -71,5 +71,5 @@ if __name__ == "__main__":
   try:
     youtube_search(args)
   except Exception as e:
-      p
+      print(e)
 ```
