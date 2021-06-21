@@ -1,4 +1,5 @@
-## 使用するAPI
+# APIv2
+## 概要
 Recent searchという最新のツイートをリストで取得するAPIを使います。
 かなりクエリパラメーターが多様なので、どれを指定するか検討が必要かと思います。
 
@@ -43,4 +44,28 @@ if __name__ == "__main__":
     argparser.add_argument("--max-results", help="Max results", default=20)
     args = argparser.parse_args()
     twitter_search(args)
+```
+
+# APIv1.1
+## 概要
+
+search APIを使います。
+ドキュメント: https://developer.twitter.com/en/docs/twitter-api/v1/tweets/search/api-reference/get-search-tweets
+result_typeで"popular"に指定すると人気ツイートを取得できます。
+
+## サンプルコード
+
+サードパーティが非常に優秀です。
+必要なライブラリ
+
+```
+$ pip install twitter
+```
+
+```python
+from twitter import *                                                           
+
+t = Twitter(auth=OAuth(TOKEN, TOKEN_SECRET, CONSUMER_KEY, CONSUMER_SECRET))
+data = t.search.tweets(q="大谷翔平", lang="ja", result_type="popular")
+print(data)
 ```
