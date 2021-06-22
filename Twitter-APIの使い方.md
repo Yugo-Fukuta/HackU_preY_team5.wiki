@@ -1,8 +1,6 @@
 
 # APIv1.1
 ## 概要
-トップツイートの検索
-
 search APIを使います。
 ドキュメント: https://developer.twitter.com/en/docs/twitter-api/v1/tweets/search/api-reference/get-search-tweets
 result_typeで"popular"に指定すると人気ツイートを取得できます。
@@ -15,6 +13,8 @@ result_typeで"popular"に指定すると人気ツイートを取得できます
 ```
 $ pip install twitter
 ```
+
+**トップツイートの検索**
 
 ```python
 from twitter import *                                                           
