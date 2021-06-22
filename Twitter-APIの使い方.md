@@ -23,6 +23,9 @@ data = t.search.tweets(q="大谷翔平", lang="ja", result_type="popular")
 print(data)
 ```
 
+レスポンス例:
+https://drive.google.com/file/d/1zuiWIr_359H1j4swc5UmS7jFrEHPr7-6/view?usp=sharing
+
 # APIv2(多分使わなさそうです)
 ## 概要
 Recent searchという最新のツイートをリストで取得するAPIを使います。
